@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Aditya Narendra — Blog</title>
 <style>
+
   :root { color-scheme: light; --ink:#221f1a; --soft:#575044; --rule:#d8cdb6;
           --paper:#fdfaf3; --card:#fffdf8; --oxblood:#8a2e22;
           --serif: Charter, 'Bitstream Charter', 'Iowan Old Style', 'Palatino Linotype', Cambria, Georgia, serif; }
@@ -128,6 +129,7 @@
     @media (max-width:1419px) { .page.active { animation:fade .35s ease; } }
     @keyframes fade { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:none; } }
   }
+
 </style>
 </head>
 <body>
@@ -136,27 +138,37 @@
   <header>
     <h1 class="name">Dr. Aditya Narendra</h1>
     <div class="tagline">AI Research Scientist · ML Researcher · GenAI Engineer</div>
-    <div><a class="chip" href="https://scholar.google.com/citations?user=ZTRpy2cAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a class="chip" href="https://orcid.org/0000-0003-1265-2981" target="_blank" rel="noopener">ORCID</a><a class="chip" href="https://linkedin.com/in/adityanarendra5103" target="_blank" rel="noopener">LinkedIn</a><a class="chip" href="https://github.com/AdityaNarendra" target="_blank" rel="noopener">GitHub</a></div>
-    <nav><button data-tab="home" class="active" style="--accent:var(--ink)">Home</button><button data-tab="llm" style="--accent:var(--c-llm)">Local LLMs</button><button data-tab="phd" style="--accent:var(--c-phd)">PhD Research</button><button data-tab="gaming" style="--accent:var(--c-game)">Gaming</button><button data-tab="skills" style="--accent:var(--c-skill)">Skills &amp; Certifications</button></nav>
+    <div>
+      <a class="chip" href="https://scholar.google.com/citations?user=ZTRpy2cAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+      <a class="chip" href="https://orcid.org/0000-0003-1265-2981" target="_blank" rel="noopener">ORCID</a>
+      <a class="chip" href="https://linkedin.com/in/adityanarendra5103" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="chip" href="https://github.com/AdityaNarendra" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <nav>
+      <button data-tab="llm" class="active" style="--accent:var(--c-llm)">Local LLMs</button>
+      <button data-tab="phd" style="--accent:var(--c-phd)">PhD Research</button>
+      <button data-tab="gaming" style="--accent:var(--c-game)">Gaming</button>
+      <button data-tab="skills" style="--accent:var(--c-skill)">Skills & Certifications</button>
+    </nav>
   </header>
   <main>
-
       <section class="page active" id="home">
         <p class="intro">Physicist turned ML researcher. PhD in astronomy (Jagiellonian University, completed 2025) applying machine learning to gamma-ray bursts and active galactic nuclei. Now a GenAI engineer building agentic systems — and running local LLMs on modest hardware because personalised, private AI is the next frontier.</p>
         <dl class="stats">
-<div><dt>Journal articles</dt><dd>12</dd></div><div><dt>International conferences</dt><dd>11</dd></div>
+<div><dt>Journal articles</dt><dd>12</dd></div>
+<div><dt>International conferences</dt><dd>11</dd></div>
         </dl>
         <div class="grid">
         <div class="card home-card" style="border-top:3px solid var(--c-llm)">
           <h2 style="color:var(--c-llm)">Local LLMs</h2>
           <p class="muted">Running, tuning and benchmarking local models — setups, configs, experiments and links to explore.</p>
-          <ul class="note-list"><li><span>Local LLM Lab — Setup &amp; Tuning</span></li><li><span>Model Benchmarks</span></li><li><span>Links to Explore</span></li><li><span>Blood — a new systems language</span></li></ul>
+          <ul class="note-list"><li><span>Local LLM Lab — Setup & Tuning</span></li><li><span>Model Benchmarks</span></li><li><span>Links to Explore</span></li><li><span>Blood — a new systems language</span></li></ul>
           <button class="goto" data-goto="llm" style="color:var(--c-llm)">Open Local LLMs &rarr;</button>
         </div>
         <div class="card home-card" style="border-top:3px solid var(--c-phd)">
           <h2 style="color:var(--c-phd)">PhD Research</h2>
           <p class="muted">Machine learning for gamma-ray bursts and active galactic nuclei. Jagiellonian University — completed 2025.</p>
-          <ul class="note-list"><li><span>PhD — ML for AGNs &amp; GRBs</span></li><li><span>Publications</span></li><li><span>Conferences, Talks &amp; Outreach</span></li></ul>
+          <ul class="note-list"><li><span>PhD — ML for AGNs & GRBs</span></li><li><span>Publications</span></li><li><span>Conferences, Talks & Outreach</span></li></ul>
           <button class="goto" data-goto="phd" style="color:var(--c-phd)">Open PhD Research &rarr;</button>
         </div>
         <div class="card home-card" style="border-top:3px solid var(--c-game)">
@@ -166,43 +178,61 @@
           <button class="goto" data-goto="gaming" style="color:var(--c-game)">Open Gaming &rarr;</button>
         </div>
         <div class="card home-card" style="border-top:3px solid var(--c-skill)">
-          <h2 style="color:var(--c-skill)">Skills &amp; Certifications</h2>
+          <h2 style="color:var(--c-skill)">Skills & Certifications</h2>
           <p class="muted">What I can do: GenAI engineering, ML, data and cloud — plus the certificates to prove it.</p>
-          <ul class="note-list"><li><span>Skills &amp; Abilities</span></li><li><span>Certifications</span></li></ul>
-          <button class="goto" data-goto="skills" style="color:var(--c-skill)">Open Skills &amp; Certifications &rarr;</button>
-        </div></div>
+          <ul class="note-list"><li><span>Skills & Abilities</span></li><li><span>Certifications</span></li></ul>
+          <button class="goto" data-goto="skills" style="color:var(--c-skill)">Open Skills & Certifications &rarr;</button>
+        </div>
+        </div>
       </section>
       <section class="page" id="llm">
         <h1 class="page-title" style="border-color:var(--c-llm)">Local LLMs</h1>
         <p class="muted">Running, tuning and benchmarking local models — setups, configs, experiments and links to explore.</p>
-        
         <article class="card" style="border-top:3px solid var(--c-llm)">
           <div class="card-head">
-            <h2>Local LLM Lab — Setup &amp; Tuning</h2>
+            <h2>Local LLM Lab — Setup & Tuning</h2>
             <span class="badge" style="color:var(--c-llm);border-color:var(--c-llm)">Active</span>
           </div>
           <div class="muted small">Updated 2026-12-27</div>
-          <div class="md"><p>Running local LLMs on an 8 GB VRAM GPU + 32 GB RAM Windows rig with LM Studio and llama.cpp. The goal: keep the KV cache and weights inside VRAM and squeeze out maximum prefill/generation speed.</p>
-<h3>Qwen3.5 9B in LM Studio — the tuning journey</h3>
-<p>Default settings were slow because the KV cache got split between VRAM and RAM. Fix: contain the KV cache fully in VRAM.</p>
+          <div class="md"><p>
+Running local LLMs on an 8 GB VRAM GPU + 32 GB RAM Windows rig with LM Studio and llama.cpp. The goal: keep the KV cache and weights inside VRAM and squeeze out maximum prefill/generation speed.
+</p>
+
+<p>
+## Qwen3.5 9B in LM Studio — the tuning journey
+</p>
+
+<p>
+Default settings were slow because the KV cache got split between VRAM and RAM. Fix: contain the KV cache fully in VRAM.
+</p>
+
 <ul>
 <li><strong>Working config</strong>: offloadRatio 0.96 (31/32 layers on GPU), contextLength 64000, KV quant <strong>Q8_0</strong>, offloadKVCacheToGpu true, physicalBatchSize 512, evalBatchSize 5120, cpuThreadPoolSize 16 → <strong>~500 tok/s prefill, 20–30 tok/s generation</strong>, ~7.97 GB VRAM.</li>
 <li>Q5_1 KV quant looked like free space, but it pushed prefill onto the CPU (112→41 tok/s prefill, ~7 tok/s gen). Q8 is the sweet spot.</li>
 <li>Prompt size matters: the same config served fast from the LM Studio chatbox but slowed down (CPU prefill) with large Telegram/Hermes payloads.</li>
 <li>Open question: what exactly triggers CPU vs GPU prefill? Is it cold prefill, or the last layer handling the KV cache?</li>
 </ul>
-<h3>Qwen 4 in llama.cpp</h3>
+<p>
+## Qwen 4 in llama.cpp
+</p>
+
 <ul>
 <li>Recipe: <code>UD-IQ4_XS -ngl 99 -ncmoe 40 --moe-cache-mib 2560 -c 32768 --spec-type draft-mtp --spec-draft-n-max 1</code> → <strong>~40 tok/s</strong> on 8 GB VRAM + 32 GB RAM.</li>
 <li>Works in both llama.cpp and LM Studio with these settings.</li>
 </ul>
-<h3>Qwen 3.6 35B</h3>
+<p>
+## Qwen 3.6 35B
+</p>
+
 <ul>
 <li>17 tok/s chatting directly in the LM Studio chatbox.</li>
 <li>Config-1: contextLength 100096, GPU offload 14 layers, KV Q8_0, 4 experts, physicalBatchSize 512.</li>
 <li>Higher token processing lowers prefill speed; the model hallucinated hard on a minPath human-eval task (50k+ tokens generated).</li>
 </ul>
-<h3>Model file locations</h3>
+<p>
+## Model file locations
+</p>
+
 <ul>
 <li>GGUF models: <code>E:\LMStudio_models\</code> (e.g. lmstudio-community\Qwen3.5-9B-GGUF)</li>
 <li>Per-model load configs: <code>C:\Users\Aditya\.lmstudio\.internal\user-concrete-model-default-config\</code></li>
@@ -214,26 +244,47 @@
             <span class="badge" style="color:var(--c-llm);border-color:var(--c-llm)">Active</span>
           </div>
           <div class="muted small">Updated 2026-12-27</div>
-          <div class="md"><p>I benchmark local models with human-eval task suites, memory-recall tests, and Protorikis Bench runs, tracking pass rate, TTFT and tokens/s.</p>
-<h3>Gemma 4 12B vs Bonsai 27B 1-bit</h3>
+          <div class="md"><p>
+I benchmark local models with human-eval task suites, memory-recall tests, and Protorikis Bench runs, tracking pass rate, TTFT and tokens/s.
+</p>
+
+<p>
+## Gemma 4 12B vs Bonsai 27B 1-bit
+</p>
+
 <ul>
 <li>PrismML's 1-bit Bonsai 27B vs Google's Gemma 4 12B (QAT).</li>
 <li>Verdict: <strong>Gemma 4 12B is both better and faster</strong>. The 1-bit Bonsai model is slow and underperforms on human-eval and memory-recall benchmarks — a grim picture for 1-bit at this size.</li>
 </ul>
-<h3>Ornith 9B vs Qwen3.5 9B</h3>
+<p>
+## Ornith 9B vs Qwen3.5 9B
+</p>
+
 <table><thead><tr><th>Metric</th><th>Qwen3.5 9B</th><th>Ornith 1.0 9B</th></tr></thead><tbody><tr><td>Pass rate (158 human-eval tasks)</td><td>134</td><td>130</td></tr><tr><td>Avg tok/s</td><td>44.2</td><td>40.2</td></tr><tr><td>TTFT</td><td>~1.4–2.2 s</td><td>~0.4–0.6 s</td></tr></tbody></table>
-<p>Qwen3.5 9B wins on pass rate and throughput; Ornith has lower TTFT.</p>
-<h3>Protorikis Bench</h3>
+<p>
+Qwen3.5 9B wins on pass rate and throughput; Ornith has lower TTFT.
+</p>
+
+<p>
+## Protorikis Bench
+</p>
+
 <ul>
 <li>Suite: https://www.protorikis.com/ — run local endpoints against it (LM Studio runtime, auth off).</li>
 <li>I'm automating extraction of run results with opencode + free LLM models: https://github.com/AdityaNarendra/Protorikis_benchmark_extractor — currently extracts the main benchmark HTML table; sub-jobs (TTFT etc.) still WIP.</li>
 </ul>
-<h3>Other benchmark tools on my radar</h3>
+<p>
+## Other benchmark tools on my radar
+</p>
+
 <ul>
 <li><strong>codeneedle</strong> — code benchmark: https://github.com/alexziskind1/codeneedle</li>
 <li><strong>draftbench</strong> — measures speculative-decoding speedups across draft/target model pairs: https://github.com/alexziskind1/draftbench</li>
 </ul>
-<h3>In progress</h3>
+<p>
+## In progress
+</p>
+
 <ul>
 <li>Gemma 4 12B QAT benchmarking (human-eval + memory recall, using the Protorikis suite).</li>
 </ul></div>
@@ -244,22 +295,34 @@
             <span class="badge" style="color:var(--c-phd);border-color:var(--c-phd)">Idea</span>
           </div>
           <div class="muted small">Updated 2026-12-27</div>
-          <div class="md"><p>Stuff I want to try. Curated from my LLM notes vault.</p>
-<h3>Models &amp; intelligence density</h3>
+          <div class="md"><p>
+Stuff I want to try. Curated from my LLM notes vault.
+</p>
+
+<p>
+## Models & intelligence density
+</p>
+
 <ul>
 <li><strong>PrismML / 1-bit Bonsai</strong> — lab focused on "intelligence density" for edge devices: https://prismml.com/ (tested Bonsai 27B 1-bit — see benchmarks note)</li>
 <li><strong>Dory-small (NVIDIA)</strong> — https://youtu.be/GrhK1VCOiGE</li>
 <li><strong>Turintech compressed-LLMs collection</strong> (Hugging Face) — https://huggingface.co/collections/turintech/compressed-llms-6acd251457ba2b9f33ad9d8a</li>
 <li><strong>Free LLM repo</strong> — https://youtube.com/shorts/RKZOKc51wz4</li>
 </ul>
-<h3>Agent tooling</h3>
+<p>
+## Agent tooling
+</p>
+
 <ul>
 <li><strong>Ponytail</strong> — "makes your AI agent think like the laziest senior dev; the best code is the code you never wrote": https://github.com/DietrichGebert/ponytail</li>
 <li><strong>Gemma 4 agentic Jinja chat template</strong> — drop-in replacement tuned for open-source agentic coding harnesses (opencode, pi, OpenHarness-style); paste into LM Studio's prompt template field: https://gist.github.com/hashangit/97dcd4ea33dc19c9f4e2d40877c34738 + https://lmstudio.ai/docs/app/advanced/prompt-template</li>
 <li><strong>Uncensored Hermes + Qwen</strong> setup — https://youtu.be/SnQwuHshhvg (try Polystrata)</li>
 <li><strong>Freefall</strong> — https://github.com/walidboulanouar/freefall</li>
 </ul>
-<h3>Apps &amp; media</h3>
+<p>
+## Apps & media
+</p>
+
 <ul>
 <li><strong>MiniMax Music 3 in ComfyUI</strong> — local AI music generation: https://docs.comfy.org/tutorials/audio/minimax/minimax-music-3 + https://www.youtube.com/watch?v=aUcDyeZgz_k</li>
 <li><strong>Baidu Unlimited-OCR</strong> — https://huggingface.co/baidu/Unlimited-OCR</li>
@@ -273,34 +336,50 @@
             <span class="badge" style="color:var(--c-phd);border-color:var(--c-phd)">Idea</span>
           </div>
           <div class="muted small">Updated 2026-12-27</div>
-          <div class="md"><p><strong>Blood</strong> — "a stupidly fast language for building anything." New open-source (MIT) systems language from <strong>Anomaly</strong>, the team behind OpenCode, announced 22 December 2026.</p>
+          <div class="md"><strong>Blood</strong> — "a stupidly fast language for building anything." New open-source (MIT) systems language from <strong>Anomaly</strong>, the team behind OpenCode, announced 22 December 2026.
+
 <ul>
 <li>Site: https://blood-lang.org/</li>
 <li>GitHub: https://github.com/anomalyco/blood</li>
 <li>Discord: https://discord.gg/blood-lang</li>
 </ul>
-<h3>Why it's interesting</h3>
+<p>
+## Why it's interesting
+</p>
+
 <ul>
 <li>Memory-safe with <strong>typed effects</strong> and <strong>built-in verification</strong>; <strong>no garbage collector</strong>; zero <code>unsafe</code>.</li>
 <li>Compiles to native code and <strong>WebAssembly</strong> — same code can run in a browser.</li>
 <li>Ships a <strong>native UI library</strong> (<code>pkg/ui</code>): one codebase renders on macOS, Linux and the web.</li>
 <li>Built for the agent era — the site carries an agent setup panel and publishes an <code>llms.txt</code> for LLM consumption.</li>
 </ul>
-<h3>Headline features</h3>
+<p>
+## Headline features
+</p>
+
 <ul>
 <li><strong>Speed claims</strong>: 2.37× faster than ripgrep on a regex search through a 50 MB log (36.3 ms vs 86.2 ms); also beats it on word-count and folder-count benchmarks. Results: https://github.com/anomalyco/blood-benchmarks</li>
 <li><strong>Effects system</strong>: functions declare <code>needs { std.sys.Fs, std.sys.Clock }</code> and <code>fails { std.sys.IoError }</code>; tests can substitute the effects.</li>
 <li><strong>Model checking</strong>: <code>verify.spec</code> explores reachable states and shows the shortest path that breaks a rule (their airlock demo).</li>
 <li><strong>Property tests</strong> with automatic shrinking to a minimal failing input.</li>
-<li><strong>Refinement types</strong>: <code>type Month = u8 where self &gt;= 1 &amp;&amp; self &lt;= 12</code> — out-of-range literals simply don't compile.</li>
+<li><strong>Refinement types</strong>: <code>type Month = u8 where self >= 1 && self <= 12</code> — out-of-range literals simply don't compile.</li>
 <li><strong>No lifetime annotations</strong>: the compiler infers borrows (<code>view str</code>) and rejects moves while borrowed — Rust-style safety without <code>'a</code> syntax.</li>
 <li><strong>Concurrency</strong>: <code>race</code> / <code>race_ok</code> with cancellation and cleanup; scopes wait for every task, including cleanup.</li>
 <li><strong>Incremental compilation</strong>: editing a function body reuses callers' type checks and reruns only affected tests.</li>
 <li><strong>Metaprogramming</strong>: <code>@derive</code> calls a Blood function to generate code at compile time.</li>
 </ul>
-<h3>Status</h3>
-<p>Early <strong>pre-alpha</strong> — cryptography and TLS are unaudited; the site says do not use them in production.</p>
-<h3>To explore</h3>
+<p>
+## Status
+</p>
+
+<p>
+Early <strong>pre-alpha</strong> — cryptography and TLS are unaudited; the site says do not use them in production.
+</p>
+
+<p>
+## To explore
+</p>
+
 <ul>
 <li>[ ] Install it and run the examples (editor support: https://github.com/anomalyco/blood/blob/HEAD/editors/README.md)</li>
 <li>[ ] Try the native UI library (<code>pkg/ui</code>)</li>
@@ -313,33 +392,52 @@
       <section class="page" id="phd">
         <h1 class="page-title" style="border-color:var(--c-phd)">PhD Research</h1>
         <p class="muted">Machine learning for gamma-ray bursts and active galactic nuclei. Jagiellonian University — completed 2025.</p>
-        
         <article class="card" style="border-top:3px solid var(--c-phd)">
           <div class="card-head">
-            <h2>PhD — ML for AGNs &amp; GRBs</h2>
+            <h2>PhD — ML for AGNs & GRBs</h2>
             <span class="badge" style="color:var(--c-game);border-color:var(--c-game)">Done</span>
           </div>
           <div class="muted small">Updated 2026-12-27</div>
-          <div class="md"><p><strong>PhD in Astronomy (applied machine learning) — Jagiellonian University, Krakow, Poland. Completed 2025.</strong></p>
-<p>Supervisors: Prof. Maria Dainotti &amp; Prof. Agnieszka Pollo. Astronomical Observatory, Jagiellonian University (QS rank #304).</p>
-<h3>Thesis</h3>
-<p>Machine learning models that predict the redshifts of active galactic nuclei (AGNs) and gamma-ray bursts (GRBs) from photometric properties — reliable distances without expensive spectroscopy, enabling statistically robust studies of how these populations evolve over cosmic time.</p>
-<h3>What the research achieved</h3>
+          <div class="md"><strong>PhD in Astronomy (applied machine learning) — Jagiellonian University, Krakow, Poland. Completed 2026.</strong>
+
+<p>
+Supervisors: Prof. Maria Dainotti & Prof. Agnieszka Pollo. Astronomical Observatory, Jagiellonian University (QS rank #304).
+</p>
+
+<p>
+## Thesis
+</p>
+
+<p>
+Machine learning models that predict the redshifts of active galactic nuclei (AGNs) and gamma-ray bursts (GRBs) from photometric properties — reliable distances without expensive spectroscopy, enabling statistically robust studies of how these populations evolve over cosmic time.
+![[Thesis_final_v5 (watermarked).pdf]]
+</p>
+
+<p>
+## What the research achieved
+</p>
+
 <ul>
 <li><strong>AGN redshifts</strong>: SuperLearner ensemble on Fermi-LAT 4LAC gamma-ray properties — Pearson 0.71, +61% more gamma-ray AGNs with inferred redshifts; MICE imputation recovered ~30% of missing data.</li>
 <li><strong>GRB redshifts</strong>: SuperLearner on Swift XRT + optical plateau features — Pearson <strong>0.91</strong>, redshifts predicted for 150+ GRBs, doubling the usable sample; LASSO feature selection, Optimal Transport bias correction; model optimised on Cyfronet and NAOJ supercomputers (SLURM).</li>
 <li><strong>Light-curve reconstruction</strong>: stochastic/GMM approach recovers missing flux in GRB light curves, cutting measurement errors by 33% on average.</li>
-<li><strong>Open-source web app</strong>: Streamlit app giving live GRB redshift predictions from user-supplied data — published alongside the A&amp;A paper.</li>
-<li><strong>Cosmology angle</strong>: GRB density-rate evolution &amp; luminosity function vs the global star-formation rate; GRBs as potential next rung on the cosmic distance ladder.</li>
+<li><strong>Open-source web app</strong>: Streamlit app giving live GRB redshift predictions from user-supplied data — published alongside the A&A paper.</li>
+<li><strong>Cosmology angle</strong>: GRB density-rate evolution & luminosity function vs the global star-formation rate; GRBs as potential next rung on the cosmic distance ladder.</li>
 </ul>
-<h3>Grants</h3>
+<p>
+## Grants
+</p>
+
 <ul>
 <li>NASA-NSPIRES <strong>Swift Cycle 19 Guest Investigator</strong> (2022–2024)</li>
 <li>NAWA STER Mobility Grant (2022)</li>
 <li>MNS 2021 doctoral grant, Jagiellonian University (2021–2022)</li>
-<li>Visibility &amp; Mobility Module ×2 (2022, 2024)</li>
+<li>Visibility & Mobility Module ×2 (2022, 2024)</li>
 </ul>
-<h3>Awards</h3>
+<p>
+## Awards
+</p>
+
 <ul>
 <li><strong>2024 Editor's Choice</strong> — Frontiers in Astronomy and Space Sciences</li>
 <li>Excellence Module Award ×2 — Jagiellonian University (2023, 2024)</li>
@@ -352,47 +450,41 @@
           </div>
           <div class="muted small">Updated 2026-12-27</div>
           <div class="md"><p>12 journal articles and 1 conference abstract (impact factors up to 8.8). Full profile: <a href="https://scholar.google.com/citations?user=ZTRpy2cAAAAJ" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://orcid.org/0000-0003-1265-2981" target="_blank" rel="noopener">ORCID</a></p>
-<h4>2025</h4>
-<ol>
-<li><strong>Probing Evolution of Long GRB Properties through their Cosmic Formation History Aided by Machine Learning-predicted Redshifts</strong> — Bal, <b class="me">Narendra</b> et al. <em>ApJ</em> 994(2), 185. <a href="https://doi.org/10.3847/1538-4357/ae1736" target="_blank" rel="noopener">DOI: 10.3847/1538-4357/ae1736</a></li>
-<li><strong>Tension between GRB and cosmic star formation rates? - Signs of an evolving population</strong> — Hartmann, Khatiya, Dainotti, <b class="me">Narendra</b> et al. AAS/High Energy Astrophysics Division 22, 114.17. Conference abstract. <a href="https://scixplorer.org/abs/2025HEAD...2211417H" target="_blank" rel="noopener">ADS</a></li>
-<li><strong>Probing Evolution of Long Gamma-Ray Burst Properties through Their Cosmic Formation History</strong> — Khatiya, Dainotti, <b class="me">Narendra</b> et al. <em>ApJ</em> 990(1), 69. <a href="https://doi.org/10.3847/1538-4357/adf219" target="_blank" rel="noopener">DOI: 10.3847/1538-4357/adf219</a></li>
-<li><strong>Gamma-ray burst redshift estimation using machine learning and the associated web app</strong> — <b class="me">Narendra</b> et al. <em>Astronomy &amp; Astrophysics</em> 698, A92. IF 5.4. <a href="https://doi.org/10.1051/0004-6361/202452651" target="_blank" rel="noopener">DOI: 10.1051/0004-6361/202452651</a></li>
-</ol>
-<h4>2024</h4>
-<ol>
-<li><strong>Gamma-Ray Bursts as Distance Indicators by a Statistical Learning Approach</strong> — Dainotti, <b class="me">Narendra</b> et al. <em>ApJL</em> 967(2), L30. IF 8.8. <a href="https://doi.org/10.3847/2041-8213/ad4970" target="_blank" rel="noopener">DOI: 10.3847/2041-8213/ad4970</a></li>
-<li><strong>Inferring the Redshift of More than 150 GRBs with a Machine-learning Ensemble Model</strong> — Dainotti, Taira, Wang, Lehman, <b class="me">Narendra</b> et al. <em>ApJS</em> 271(1), 22. IF 8.6. <a href="https://doi.org/10.3847/1538-4365/ad1aaf" target="_blank" rel="noopener">DOI: 10.3847/1538-4365/ad1aaf</a></li>
-</ol>
-<h4>2023</h4>
-<ol>
-<li><strong>GRB optical and X-ray plateau properties classifier using unsupervised machine learning</strong> — Bhardwaj, Dainotti, Venkatesh, <b class="me">Narendra</b> et al. <em>MNRAS</em> 525(4), 5204–5223. IF 4.8. <a href="https://doi.org/10.1093/mnras/stad2593" target="_blank" rel="noopener">DOI: 10.1093/mnras/stad2593</a></li>
-<li><strong>Fermi LAT AGN classification using supervised machine learning</strong> — Cooper, Dainotti, <b class="me">Narendra</b> et al. <em>MNRAS</em> 525(2), 1731–1745. IF 4.8. <a href="https://doi.org/10.1093/mnras/stad2193" target="_blank" rel="noopener">DOI: 10.1093/mnras/stad2193</a></li>
-<li><strong>A Stochastic Approach to Reconstruct Gamma-Ray-burst Light Curves</strong> — Dainotti, Sharma, <b class="me">Narendra</b> et al. <em>ApJS</em> 267(2), 42. IF 8.6. <a href="https://doi.org/10.3847/1538-4365/acdd07" target="_blank" rel="noopener">DOI: 10.3847/1538-4365/acdd07</a></li>
-</ol>
-<h4>2022</h4>
-<ol>
-<li><strong>Predicting the Redshift of Gamma-Ray Loud AGNs Using Supervised Machine Learning. II</strong> — <b class="me">Narendra</b> et al. <em>ApJS</em> 259(2), 55. IF 8.6. <a href="https://doi.org/10.3847/1538-4365/ac545a" target="_blank" rel="noopener">DOI: 10.3847/1538-4365/ac545a</a></li>
-<li><strong>Using Multivariate Imputation by Chained Equations to Predict Redshifts of Active Galactic Nuclei</strong> — Gibson, <b class="me">Narendra</b> et al. <em>Frontiers in Astronomy and Space Sciences</em> 9, 836215. IF 2.6. <a href="https://doi.org/10.3389/fspas.2022.836215" target="_blank" rel="noopener">DOI: 10.3389/fspas.2022.836215</a></li>
-</ol>
-<h4>2021</h4>
-<ol>
-<li><strong>Predicting the Redshift of γ-Ray-loud AGNs Using Supervised Machine Learning</strong> — Dainotti, Bogdan, <b class="me">Narendra</b> et al. <em>ApJ</em> 920(2), 118. IF 4.8. <a href="https://doi.org/10.3847/1538-4357/ac1748" target="_blank" rel="noopener">DOI: 10.3847/1538-4357/ac1748</a></li>
-</ol>
-<h4>2020</h4>
-<ol>
-<li><strong>Validation of estimated cloud fraction from MERRA-2 and AIRS data using ground based observation over IAO, Hanle</strong> — Ningombam, <b class="me">Narendra</b> et al. <em>Advances in Space Research</em> 66(4), 826–843. IF 2.6. <a href="https://doi.org/10.1016/j.asr.2020.05.001" target="_blank" rel="noopener">DOI: 10.1016/j.asr.2020.05.001</a></li>
-</ol></div>
+<h3>2025</h3><ul class="refs">
+<li><div class="ref-title">Probing Evolution of Long GRB Properties through their Cosmic Formation History Aided by Machine Learning-predicted Redshifts</div><div>Bal, <b class="me">Narendra</b> et al. <em>ApJ</em> 994(2), 185.</div><a class="doi" href="https://doi.org/10.3847/1538-4357/ae1736" target="_blank" rel="noopener" title="https://doi.org/10.3847/1538-4357/ae1736">DOI ↗</a></li>
+<li><div class="ref-title">Tension between GRB and cosmic star formation rates? - Signs of an evolving population</div><div>Hartmann, Khatiya, Dainotti, <b class="me">Narendra</b> et al. <em>AAS/High Energy Astrophysics Division</em> 22, 114.17. Conference abstract.</div><a class="doi" href="https://scixplorer.org/abs/2025HEAD...2211417H" target="_blank" rel="noopener" title="https://scixplorer.org/abs/2025HEAD...2211417H">ADS ↗</a></li>
+<li><div class="ref-title">Probing Evolution of Long Gamma-Ray Burst Properties through Their Cosmic Formation History</div><div>Khatiya, Dainotti, <b class="me">Narendra</b> et al. <em>ApJ</em> 990(1), 69.</div><a class="doi" href="https://doi.org/10.3847/1538-4357/adf219" target="_blank" rel="noopener" title="https://doi.org/10.3847/1538-4357/adf219">DOI ↗</a></li>
+<li><div class="ref-title">Gamma-ray burst redshift estimation using machine learning and the associated web app</div><div><b class="me">Narendra</b> et al. <em>Astronomy &amp; Astrophysics</em> 698, A92. IF 5.4.</div><a class="doi" href="https://doi.org/10.1051/0004-6361/202452651" target="_blank" rel="noopener" title="https://doi.org/10.1051/0004-6361/202452651">DOI ↗</a></li>
+</ul>
+<h3>2024</h3><ul class="refs">
+<li><div class="ref-title">Gamma-Ray Bursts as Distance Indicators by a Statistical Learning Approach</div><div>Dainotti, <b class="me">Narendra</b> et al. <em>ApJL</em> 967(2), L30. IF 8.8.</div><a class="doi" href="https://doi.org/10.3847/2041-8213/ad4970" target="_blank" rel="noopener" title="https://doi.org/10.3847/2041-8213/ad4970">DOI ↗</a></li>
+<li><div class="ref-title">Inferring the Redshift of More than 150 GRBs with a Machine-learning Ensemble Model</div><div>Dainotti, Taira, Wang, Lehman, <b class="me">Narendra</b> et al. <em>ApJS</em> 271(1), 22. IF 8.6.</div><a class="doi" href="https://doi.org/10.3847/1538-4365/ad1aaf" target="_blank" rel="noopener" title="https://doi.org/10.3847/1538-4365/ad1aaf">DOI ↗</a></li>
+</ul>
+<h3>2023</h3><ul class="refs">
+<li><div class="ref-title">GRB optical and X-ray plateau properties classifier using unsupervised machine learning</div><div>Bhardwaj, Dainotti, Venkatesh, <b class="me">Narendra</b> et al. <em>MNRAS</em> 525(4), 5204–5223. IF 4.8.</div><a class="doi" href="https://doi.org/10.1093/mnras/stad2593" target="_blank" rel="noopener" title="https://doi.org/10.1093/mnras/stad2593">DOI ↗</a></li>
+<li><div class="ref-title">Fermi LAT AGN classification using supervised machine learning</div><div>Cooper, Dainotti, <b class="me">Narendra</b> et al. <em>MNRAS</em> 525(2), 1731–1745. IF 4.8.</div><a class="doi" href="https://doi.org/10.1093/mnras/stad2193" target="_blank" rel="noopener" title="https://doi.org/10.1093/mnras/stad2193">DOI ↗</a></li>
+<li><div class="ref-title">A Stochastic Approach to Reconstruct Gamma-Ray-burst Light Curves</div><div>Dainotti, Sharma, <b class="me">Narendra</b> et al. <em>ApJS</em> 267(2), 42. IF 8.6.</div><a class="doi" href="https://doi.org/10.3847/1538-4365/acdd07" target="_blank" rel="noopener" title="https://doi.org/10.3847/1538-4365/acdd07">DOI ↗</a></li>
+</ul>
+<h3>2022</h3><ul class="refs">
+<li><div class="ref-title">Predicting the Redshift of Gamma-Ray Loud AGNs Using Supervised Machine Learning. II</div><div><b class="me">Narendra</b> et al. <em>ApJS</em> 259(2), 55. IF 8.6.</div><a class="doi" href="https://doi.org/10.3847/1538-4365/ac545a" target="_blank" rel="noopener" title="https://doi.org/10.3847/1538-4365/ac545a">DOI ↗</a></li>
+<li><div class="ref-title">Using Multivariate Imputation by Chained Equations to Predict Redshifts of Active Galactic Nuclei</div><div>Gibson, <b class="me">Narendra</b> et al. <em>Frontiers in Astronomy and Space Sciences</em> 9, 836215. IF 2.6.</div><a class="doi" href="https://doi.org/10.3389/fspas.2022.836215" target="_blank" rel="noopener" title="https://doi.org/10.3389/fspas.2022.836215">DOI ↗</a></li>
+</ul>
+<h3>2021</h3><ul class="refs">
+<li><div class="ref-title">Predicting the Redshift of γ-Ray-loud AGNs Using Supervised Machine Learning</div><div>Dainotti, Bogdan, <b class="me">Narendra</b> et al. <em>ApJ</em> 920(2), 118. IF 4.8.</div><a class="doi" href="https://doi.org/10.3847/1538-4357/ac1748" target="_blank" rel="noopener" title="https://doi.org/10.3847/1538-4357/ac1748">DOI ↗</a></li>
+</ul>
+<h3>2020</h3><ul class="refs">
+<li><div class="ref-title">Validation of estimated cloud fraction from MERRA-2 and AIRS data using ground based observation over IAO, Hanle</div><div>Ningombam, <b class="me">Narendra</b> et al. <em>Advances in Space Research</em> 66(4), 826–843. IF 2.6.</div><a class="doi" href="https://doi.org/10.1016/j.asr.2020.05.001" target="_blank" rel="noopener" title="https://doi.org/10.1016/j.asr.2020.05.001">DOI ↗</a></li>
+</ul></div>
         </article>
         <article class="card" style="border-top:3px solid var(--c-phd)">
           <div class="card-head">
-            <h2>Conferences, Talks &amp; Outreach</h2>
+            <h2>Conferences, Talks & Outreach</h2>
             <span class="badge" style="color:var(--c-game);border-color:var(--c-game)">Done</span>
           </div>
           <div class="muted small">Updated 2026-12-27</div>
           <div class="md"><p>11 international conferences attended/presented (2021–2024) and 1 conference abstract (2025), across Europe, USA and Asia.</p>
-<ol>
-<li><strong>22nd AAS/High Energy Astrophysics Division Meeting</strong> — Nov 2025. Co-author abstract: <em>Tension between GRB and cosmic star formation rates? - Signs of an evolving population</em> (114.17). <a href="https://scixplorer.org/abs/2025HEAD...2211417H" target="_blank" rel="noopener">ADS</a></li>
+<ol class="timeline">
+<li><strong>22nd AAS/High Energy Astrophysics Division Meeting</strong> — Nov 2025. Co-author abstract: <em>Tension between GRB and cosmic star formation rates? - Signs of an evolving population</em> (114.17). <a class="doi" href="https://scixplorer.org/abs/2025HEAD...2211417H" target="_blank" rel="noopener" title="https://scixplorer.org/abs/2025HEAD...2211417H">ADS ↗</a></li>
 <li><strong>17th Marcel Grossmann Meeting</strong> — Pescara, Italy, Jul 2024. Two oral presentations (<em>A Stochastic Approach to Reconstruct Gamma-Ray-burst Light Curves</em>; <em>Gamma-ray Bursts as Distance Indicators by a Statistical Learning Approach</em>). <strong>Co-chaired the AI3 session.</strong></li>
 <li><strong>Astroinformatics 2023</strong> — Capodimonte Observatory, Naples, Italy, Oct 2023. Oral: <em>Predicting the redshift of AGNs using SuperLearner</em>.</li>
 <li><strong>XLI Congress of the Polish Astronomical Society</strong> — Toruń, Poland, Sep 2023. Oral: <em>A Stochastic Approach to Reconstruct Gamma-Ray-burst Light Curves</em>.</li>
@@ -405,37 +497,46 @@
 <li><strong>NAOJ Workshop</strong> — National Astronomical Observatory of Japan, Jul 2021. Virtual oral.</li>
 <li><strong>Statistical Studies and ML in Space Science</strong> — Space Science Institute, Boulder, USA, May 2021. Virtual oral.</li>
 </ol>
-<h3>Workshops &amp; schools</h3>
-<ul>
+<details><summary><h3>Workshops &amp; schools</h3></summary><ul>
 <li>Fermi Summer School — NASA Goddard, 2021</li>
 <li>DAWN Winter School — Cosmic DAWN Center, Copenhagen, 2021</li>
 <li>Summer School in Statistics for Astronomers XVI — Penn State, 2021</li>
 <li>Workshop on Astronomy and Astrophysics — NIT Rourkela, 2018</li>
-</ul>
-<h3>Organising &amp; outreach</h3>
-<ul>
+</ul></details>
+<details><summary><h3>Organising &amp; outreach</h3></summary><ul>
 <li>Local Organising Committee — <strong>Cosmoverse 2024</strong> &amp; <strong>Particle Astrophysics 2023</strong> (Krakow)</li>
 <li><strong>Night Under The Stars</strong> public outreach programme, Jagiellonian University — multiple public talks</li>
 <li>Featured interview — AAS Journal Author Series (YouTube) on my first-author AGN redshift paper</li>
-</ul></div>
+</ul></details></div>
         </article>
       </section>
       <section class="page" id="gaming">
         <h1 class="page-title" style="border-color:var(--c-game)">Gaming</h1>
         <p class="muted">My hobby — the games I play and the thoughts they spark.</p>
-        
         <article class="card" style="border-top:3px solid var(--c-game)">
           <div class="card-head">
             <h2>Gaming Log</h2>
             <span class="badge" style="color:var(--c-llm);border-color:var(--c-llm)">Active</span>
           </div>
           <div class="muted small">Updated 2026-12-27</div>
-          <div class="md"><p>Gaming is my hobby — this is where I record my thoughts on the games I play: reviews, impressions, and whatever else comes to mind.</p>
-<h3>Games I play</h3>
-<p><em>(Tell Blog Lab which games you're into and this list fills up — e.g. "I'm playing X, loved the Y level".)</em></p>
-<h3>Thoughts &amp; reviews</h3>
-<p><em>No entries yet. Send me a thought — "finished game Z, the ending was weak" — and it lands here as a dated entry.</em></p>
-<h4>Template for new entries</h4>
+          <div class="md"><p>
+Gaming is my hobby — this is where I record my thoughts on the games I play: reviews, impressions, and whatever else comes to mind.
+</p>
+
+<p>
+## Games I play
+</p>
+
+<em>(Tell Blog Lab which games you're into and this list fills up — e.g. "I'm playing X, loved the Y level".)</em>
+
+<p>
+## Thoughts & reviews
+</p>
+
+<em>No entries yet. Send me a thought — "finished game Z, the ending was weak" — and it lands here as a dated entry.</em>
+
+<h3>Template for new entries</h3>
+
 <ul>
 <li><strong>Game</strong>: title</li>
 <li><strong>Verdict</strong>: one-line take</li>
@@ -444,33 +545,85 @@
         </article>
       </section>
       <section class="page" id="skills">
-        <h1 class="page-title" style="border-color:var(--c-skill)">Skills &amp; Certifications</h1>
+        <h1 class="page-title" style="border-color:var(--c-skill)">Skills & Certifications</h1>
         <p class="muted">What I can do: GenAI engineering, ML, data and cloud — plus the certificates to prove it.</p>
-        
         <article class="card" style="border-top:3px solid var(--c-skill)">
           <div class="card-head">
-            <h2>Skills &amp; Abilities</h2>
+            <h2>Skills & Abilities</h2>
             <span class="badge" style="color:var(--c-llm);border-color:var(--c-llm)">Active</span>
           </div>
           <div class="muted small">Updated 2026-12-27</div>
-          <div class="md"><h3>GenAI &amp; Agentic Systems</h3>
-<p>LangGraph, LangChain, AutoGen, CrewAI, OpenAI Agent SDK, Azure OpenAI, Ollama, LM Studio, prompt engineering, tool calling, MCP, structured outputs (Pydantic), hybrid search, agent memory &amp; context management, plan-and-execute pipelines, human-in-the-loop workflows.</p>
-<h3>RAG &amp; Retrieval</h3>
-<p>RAG design, optimisation and evaluation; embedding generation; chunking strategies; cross-document retrieval. Vector stores: PostgreSQL, ChromaDB, Azure AI Search. Embeddings: HuggingFace, Nomic.</p>
-<h3>Machine Learning &amp; Statistics</h3>
-<p>Supervised, unsupervised and ensemble learning (SuperLearner); Random Forest, XGBoost, GAM, GLM, SVM, Gaussian Mixture Models, CNNs; feature selection (LASSO); model optimisation &amp; evaluation; data imputation (MICE); class balancing (SMOTE); bias correction (Optimal Transport, M-estimation); regression &amp; classification analysis.</p>
-<h3>Data Engineering &amp; Analysis</h3>
-<p>SQL, PySpark; data collection, cleaning, modelling and engineering; EDA; large-scale dataset pipelines.</p>
-<h3>Cloud, MLOps &amp; Infrastructure</h3>
-<p>Azure AI Foundry, Azure Cosmos DB, Azure Key Vault, Azure Search, AWS; Docker; Jenkins, CI/CD; Apache Airflow; FastAPI; workflow automation and fault-tolerant pipelines; High-Performance Computing (HPC) with SLURM.</p>
-<h3>Programming</h3>
-<p>Python, R, C++, Bash scripting, Mathematica, LaTeX.</p>
-<h3>Databases &amp; Version Control</h3>
-<p>MySQL, SQL, MongoDB, PostgreSQL; GitHub, GitLab.</p>
-<h3>Tools &amp; Visualisation</h3>
-<p>VS Code, Cursor, Jupyter, RStudio, Streamlit, Visual Studio; Matplotlib, GGPlots, Seaborn, MS PowerPoint.</p>
-<h3>Leadership</h3>
-<p>Client engagement — translating business problems into analytics solutions; mentoring junior team members; architectural decision-making for production AI systems.</p></div>
+          <div class="md"><p>
+## GenAI & Agentic Systems
+</p>
+
+<p>
+#LangGraph, #LangChain, #AutoGen, #CrewAI, #OpenAI #AgentSDK, #Azure #OpenAI, #Ollama, #LMStudio, #prompt_engineering, #tool_calling, #MCP, #Pydantic, #hybrid_search, #agent_memory, #Strata, #HITL_workflows, #HermesAgent, #LocalLLM
+</p>
+
+<p>
+## RAG & Retrieval
+</p>
+
+<p>
+RAG design, optimisation and evaluation; embedding generation; chunking strategies; cross-document retrieval. Vector stores: PostgreSQL, ChromaDB, Azure AI Search. Embeddings: HuggingFace, Nomic.
+</p>
+
+<p>
+## Machine Learning & Statistics
+</p>
+
+<p>
+Supervised, unsupervised and ensemble learning (SuperLearner); Random Forest, XGBoost, GAM, GLM, SVM, Gaussian Mixture Models, CNNs; feature selection (LASSO); model optimisation & evaluation; data imputation (MICE); class balancing (SMOTE); bias correction (Optimal Transport, M-estimation); regression & classification analysis.
+</p>
+
+<p>
+## Data Engineering & Analysis
+</p>
+
+<p>
+SQL, PySpark; data collection, cleaning, modelling and engineering; EDA; large-scale dataset pipelines.
+</p>
+
+<p>
+## Cloud, MLOps & Infrastructure
+</p>
+
+<p>
+Azure AI Foundry, Azure Cosmos DB, Azure Key Vault, Azure Search, AWS; Docker; Jenkins, CI/CD; Apache Airflow; FastAPI; workflow automation and fault-tolerant pipelines; High-Performance Computing (HPC) with SLURM.
+</p>
+
+<p>
+## Programming
+</p>
+
+<p>
+Python, R, C++, Bash scripting, Mathematica, LaTeX.
+</p>
+
+<p>
+## Databases & Version Control
+</p>
+
+<p>
+MySQL, SQL, MongoDB, PostgreSQL; GitHub, GitLab.
+</p>
+
+<p>
+## Tools & Visualisation
+</p>
+
+<p>
+VS Code, Cursor, Jupyter, RStudio, Streamlit, Visual Studio; Matplotlib, GGPlots, Seaborn, MS PowerPoint.
+</p>
+
+<p>
+## Leadership
+</p>
+
+<p>
+Client engagement — translating business problems into analytics solutions; mentoring junior team members; architectural decision-making for production AI systems.
+</p></div>
         </article>
         <article class="card" style="border-top:3px solid var(--c-skill)">
           <div class="card-head">
@@ -478,7 +631,7 @@
             <span class="badge" style="color:var(--c-llm);border-color:var(--c-llm)">Active</span>
           </div>
           <div class="muted small">Updated 2026-12-27</div>
-          <div class="md"><ul>
+          <div class="md"><details><summary><h3>All certificates (9)</h3></summary><ul>
 <li><strong>Claude Certified Architect — Foundations</strong> · Anthropic · issued Jun 2026 · Cert 852t2imu2zy2</li>
 <li><strong>AI Engineer Agentic Track</strong> · Udemy · issued Apr 2026 · Cert UC-796468aa-044b-456f-ae84-c0739f6d97d0</li>
 <li><strong>Claude with Anthropic API</strong> · Anthropic · issued Apr 2026 · Cert 4gn5zfj3pq9j</li>
@@ -488,15 +641,15 @@
 <li><strong>Claude Code in Action</strong> · Anthropic · issued Apr 2026 · Cert uz3qfnr7bwzu</li>
 <li><strong>Learning MongoDB</strong> · completion certificate</li>
 <li><strong>MySQL Essential Training</strong> · completion certificate</li>
-</ul>
+</ul></details>
 <p>Certificate files: <code>E:\Job\Certifications</code> (PDFs).</p></div>
         </article>
       </section>
   </main>
-  <footer>Generated from the Blog-Lab Obsidian vault · Last note update: 2026-12-27 · Built 2027-01-01</footer>
+  <footer>Generated from the Blog-Lab Obsidian vault · Last note update: 2026-12-27 · Built 2027-01-02</footer>
 </div>
-
 <script>
+
   const btns = document.querySelectorAll('nav button');
   function show(id) {
     document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === id));
@@ -509,11 +662,11 @@
     el.addEventListener('click', () => show(el.dataset.goto)));
   const h = location.hash.slice(1);
   if (h && document.getElementById(h)) show(h);
+
 </script>
-
-
 <button class="tool" id="top" hidden>↑ Top</button>
 <script>
+
 (() => {
   const root = document.documentElement, t = document.getElementById('theme');
   const set = night => { root.dataset.theme = night ? 'night' : 'day'; t.textContent = night ? '☀ Day' : '☾ Night'; };
@@ -537,7 +690,7 @@
     page.querySelector('.card').before(nav);
   }
 })();
-</script>
 
+</script>
 </body>
 </html>
